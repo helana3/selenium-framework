@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Tests">
+    <test name="End to End Test" >
+        <groups>
+            <run>
+<!--                <include name="regression"/>-->
+<!--                <include name="smoke"/>-->
+                <!--                    <include name="sanity"/>-->
+            </run>
+        </groups>
+        <classes>
+            <class name="base.Base"/>
+            <class name="screen_test.HomeTest"/>
+            <class name="screen_test.RegisterTest"/>
+            <class name="screen_test.OrganizationTest"/>
+
+        </classes>
+
+    </test>
+</suite>
